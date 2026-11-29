@@ -1,0 +1,233 @@
+/* ===== Navbar ===== */
+body { font-family: "Work Sans", "Segoe UI", Arial, sans-serif; }
+
+.tz-navbar { padding: 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.tz-navbar .container { min-height: 92px; }
+
+.tz-logo-text { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.6rem; margin-left: 4px; }
+.tz-logo-text .trip { color: #1b3a57; }
+.tz-logo-text .zap  { color: #1da1f2; }
+
+.tz-navbar .nav-link {
+  color: #111; font-weight: 500; font-size: 1.05rem;
+  padding: 0 1.1rem; transition: color .2s;
+}
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.show { color: #1da1f2; }
+
+/* panah kecil dropdown */
+.tz-navbar .dropdown-toggle::after {
+  border: solid #888; border-width: 0 1px 1px 0;
+  display: inline-block; padding: 2.5px; margin-left: .45em;
+  transform: rotate(45deg); vertical-align: 2px;
+}
+
+.tz-navbar .dropdown-menu {
+  border: 0; border-radius: 0; margin-top: 0;
+  border-top: 3px solid #1da1f2;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+.tz-navbar .dropdown-item { padding: .6rem 1.4rem; font-size: .95rem; }
+.tz-navbar .dropdown-item:hover { background: #1da1f2; color: #fff; }
+
+/* ===== Slider ===== */
+.tz-slide {
+  height: calc(100vh - 92px);
+  min-height: 480px;
+  background-size: cover;
+  background-position: center;
+  background-color: #12507f;
+}
+
+.tz-slide-1 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.tz-slide-2 { background-image: url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.tz-slide-3 { background-image: url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+
+.tz-slide::before { content: ""; position: absolute; inset: 0; background: rgba(5,25,60,.25); }
+
+.tz-caption { top: 50%; bottom: auto; transform: translateY(15%); }
+.tz-title {
+  font-family: "Great Vibes", "Brush Script MT", "Lucida Handwriting", cursive;
+  font-size: clamp(3rem, 8vw, 6.5rem); font-weight: 400; margin-bottom: .2rem;
+}
+.tz-sub { font-size: clamp(1.1rem, 2.4vw, 1.9rem); font-weight: 500; margin-bottom: 2rem; }
+.tz-btn { border-radius: 2px; padding: .8rem 3rem; font-weight: 600; border-width: 1px; }
+.tz-btn:hover { background: #1da1f2; border-color: #1da1f2; color: #fff; }
+
+/* Tombol panah kiri/kanan */
+.tz-ctrl { width: 90px; opacity: 1; }
+.tz-arrow {
+  width: 56px; height: 56px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.15); color: #fff; font-size: 1.2rem;
+  transition: background .2s;
+}
+.tz-ctrl:hover .tz-arrow { background: rgba(29,161,242,.85); }
+
+@media (max-width: 991.98px) {
+  .tz-navbar .container { min-height: 70px; }
+  .tz-navbar .nav-link { padding: .7rem 0; }
+  .tz-slide { height: 70vh; }
+  .tz-ctrl { width: 50px; }
+  .tz-arrow { width: 40px; height: 40px; }
+}
+
+
+
+/* ===== Navbar ===== */
+body { font-family: "Work Sans", "Segoe UI", Arial, sans-serif; }
+
+.tz-navbar { padding: 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.tz-navbar .container { min-height: 92px; }
+
+.tz-logo-text { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.6rem; margin-left: 4px; }
+.tz-logo-text .trip { color: #1b3a57; }
+.tz-logo-text .zap  { color: #1da1f2; }
+
+.tz-navbar .nav-link {
+  color: #111; font-weight: 500; font-size: 1.05rem;
+  padding: 0 1.1rem; transition: color .2s;
+}
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.show { color: #1da1f2; }
+
+.tz-navbar .dropdown-toggle::after {
+  border: solid #888; border-width: 0 1px 1px 0;
+  display: inline-block; padding: 2.5px; margin-left: .45em;
+  transform: rotate(45deg); vertical-align: 2px;
+}
+
+.tz-navbar .dropdown-menu {
+  border: 0; border-radius: 0; margin-top: 0;
+  border-top: 3px solid #1da1f2;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+.tz-navbar .dropdown-item { padding: .6rem 1.4rem; font-size: .95rem; }
+.tz-navbar .dropdown-item:hover { background: #1da1f2; color: #fff; }
+
+/* ===== Slider ===== */
+.tz-slide {
+  height: calc(100vh - 92px);
+  min-height: 480px;
+  background-size: cover;
+  background-position: center;
+  background-color: #12507f;
+}
+
+.tz-slide-1 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.tz-slide-2 { background-image: url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.tz-slide-3 { background-image: url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+
+.tz-slide::before { content: ""; position: absolute; inset: 0; background: rgba(5,25,60,.25); }
+
+.tz-caption { top: 50%; bottom: auto; transform: translateY(15%); }
+.tz-title {
+  font-family: "Great Vibes", "Brush Script MT", "Lucida Handwriting", cursive;
+  font-size: clamp(3rem, 8vw, 6.5rem); font-weight: 400; margin-bottom: .2rem;
+}
+.tz-sub { font-size: clamp(1.1rem, 2.4vw, 1.9rem); font-weight: 500; margin-bottom: 2rem; }
+.tz-btn { border-radius: 2px; padding: .8rem 3rem; font-weight: 600; border-width: 1px; }
+.tz-btn:hover { background: #1da1f2; border-color: #1da1f2; color: #fff; }
+
+/* Tombol panah kiri/kanan */
+.tz-ctrl { width: 90px; opacity: 1; }
+.tz-arrow {
+  width: 56px; height: 56px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.15); color: #fff; font-size: 1.2rem;
+  transition: background .2s;
+}
+.tz-ctrl:hover .tz-arrow { background: rgba(29,161,242,.85); }
+
+@media (max-width: 991.98px) {
+  .tz-navbar .container { min-height: 70px; }
+  .tz-navbar .nav-link { padding: .7rem 0; }
+  .tz-slide { height: 70vh; }
+  .tz-ctrl { width: 50px; }
+  .tz-arrow { width: 40px; height: 40px; }
+}
+
+
+/* ===== Navbar ===== */
+body { font-family: "Work Sans", "Segoe UI", Arial, sans-serif; }
+
+.tz-navbar { padding: 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.tz-navbar .container { min-height: 92px; }
+
+.tz-logo-text { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.6rem; margin-left: 4px; }
+.tz-logo-text .trip { color: #1b3a57; }
+.tz-logo-text .zap  { color: #00a8e8; }
+
+.tz-navbar .nav-link {
+  color: #111; font-weight: 500; font-size: 1.05rem;
+  padding: 0 1.1rem; transition: color .2s;
+}
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.show { color: #00a8e8; }
+
+.tz-navbar .dropdown-toggle::after {
+  border: solid #888; border-width: 0 1px 1px 0;
+  display: inline-block; padding: 2.5px; margin-left: .45em;
+  transform: rotate(45deg); vertical-align: 2px;
+}
+
+.tz-navbar .dropdown-menu {
+  border: 0; border-radius: 0; margin-top: 0;
+  border-top: 3px solid #00a8e8;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+.tz-navbar .dropdown-item { padding: .6rem 1.4rem; font-size: .95rem; }
+.tz-navbar .dropdown-item:hover { background: #00a8e8; color: #fff; }
+
+/* ===== Slider ===== */
+.tz-slide {
+  height: calc(100vh - 92px);
+  min-height: 480px;
+  background-size: cover;
+  background-position: center;
+  background-color: #12507f;
+}
+
+.tz-slide-1 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.tz-slide-2 { background-image: url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.tz-slide-3 { background-image: url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+
+.tz-slide::before { content: ""; position: absolute; inset: 0; background: rgba(5,25,60,.25); }
+
+.tz-caption { top: 50%; bottom: auto; transform: translateY(15%); }
+.tz-title {
+  font-family: "Great Vibes", "Brush Script MT", "Lucida Handwriting", cursive;
+  font-size: clamp(3rem, 8vw, 6.5rem); font-weight: 400; margin-bottom: .2rem;
+}
+.tz-sub { font-size: clamp(1.1rem, 2.4vw, 1.9rem); font-weight: 500; margin-bottom: 2rem; }
+.tz-btn { border-radius: 2px; padding: .8rem 3rem; font-weight: 600; border-width: 1px; }
+.tz-btn:hover { background: #00a8e8; border-color: #00a8e8; color: #fff; }
+
+/* Tombol panah kiri/kanan */
+.tz-ctrl { width: 90px; opacity: 1; }
+.tz-arrow {
+  width: 56px; height: 56px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.15); color: #fff; font-size: 1.2rem;
+  transition: background .2s;
+}
+.tz-ctrl:hover .tz-arrow { background: rgba(29,161,242,.85); }
+
+@media (max-width: 991.98px) {
+  .tz-navbar .container { min-height: 70px; }
+  .tz-navbar .nav-link { padding: .7rem 0; }
+  .tz-slide { height: 70vh; }
+  .tz-ctrl { width: 50px; }
+  .tz-arrow { width: 40px; height: 40px; }
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+
+.tz-navbar .dropdown-menu { border: 1px solid #b9bec6; border-radius: 0; padding: 0; min-width: 220px; box-shadow: none; margin-top: 0; }
+.tz-navbar .dropdown-item { color: #0e2240; font-size: 1.05rem; padding: .95rem 1.3rem; }
+.tz-navbar .dropdown-item:hover, .tz-navbar .dropdown-item:focus { background: #f4f5f7; color: #00a8e8; }
+
+.tz-ctrl { width: 140px; }
+.tz-arrow { width: 80px; height: 80px; background: rgba(0,0,0,.25); font-size: 1.4rem; }
+.tz-ctrl:hover .tz-arrow { background: #00a8e8; }
+@media (max-width: 991.98px) { .tz-ctrl { width: 60px; } .tz-arrow { width: 44px; height: 44px; font-size: 1rem; } }

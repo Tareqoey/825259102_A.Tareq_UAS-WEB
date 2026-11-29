@@ -1,0 +1,172 @@
+:root {
+  --tz-blue: #00a8e8; --tz-blue-dark: #0093cf; --tz-navy: #0e2240; --tz-gray: #8a8f9a;
+  --tz-head: "Playfair Display", Georgia, "Times New Roman", serif;
+  --tz-script: "Great Vibes", "Brush Script MT", "Lucida Handwriting", cursive;
+}
+
+/* ===== Umum ===== */
+.tz-section { padding: 100px 0; }
+.tz-bg-light { background: #f4f5f7; }
+.tz-muted { color: var(--tz-gray); line-height: 1.9; }
+
+.tz-script { display: flex; align-items: center; gap: 14px; font-family: var(--tz-script); color: var(--tz-blue); font-size: 2.1rem; line-height: 1.2; margin-bottom: .3rem; }
+.text-center .tz-script { justify-content: center; }
+.tz-script::before, .tz-script::after { content: ""; flex: 0 0 62px; height: 2px;
+  background: linear-gradient(to right, var(--tz-blue) 0 5px, transparent 5px 10px, var(--tz-blue) 10px 15px, transparent 15px 20px, var(--tz-blue) 20px); }
+.tz-script::after { transform: scaleX(-1); }
+
+.tz-title-sec { font-family: var(--tz-head); font-weight: 700; color: var(--tz-navy); font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 1.2rem; }
+
+.tz-btn-solid { background: var(--tz-blue); border: 1px solid var(--tz-blue); color: #fff; border-radius: 3px; padding: .95rem 2.1rem; font-weight: 500; }
+.tz-btn-solid:hover { background: var(--tz-blue-dark); border-color: var(--tz-blue-dark); color: #fff; }
+.tz-btn-outline { background: #fff; border: 1px solid var(--tz-blue); color: var(--tz-blue); border-radius: 3px; padding: .9rem 2.2rem; font-weight: 500; }
+.tz-btn-outline:hover { background: var(--tz-blue); border-color: var(--tz-blue); color: #fff; }
+
+/* ===== Gambar: file bernama di folder images/ ===== */
+.tz-pic { background-size: cover; background-position: center; background-color: #12507f; }
+
+/* ===== Booking ===== */
+.tz-booking { position: relative; z-index: 5; margin-top: -95px; }
+.tz-booking-card { background: #fff; margin: 0; padding: 48px 40px 52px; border: 1px solid #d5d9df; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+.tz-booking-card .form-label { color: var(--tz-gray); font-weight: 500; font-size: .95rem; margin-bottom: .7rem; }
+.tz-booking-card .form-control, .tz-booking-card .form-select { height: 60px; border-radius: 3px; }
+.tz-booking-card .form-control { background: #f4f6f8; border: 0; }
+.tz-booking-card .form-select { border: 1px solid #d5d9df; }
+.tz-btn-search { height: 60px; background: var(--tz-blue); border: 0; color: #fff; font-weight: 500; font-size: 1rem; border-radius: 3px; }
+.tz-btn-search:hover { background: var(--tz-blue-dark); color: #fff; }
+
+/* ===== About ===== */
+.tz-about-frame { position: relative; }
+.tz-about-frame::before { content: ""; position: absolute; top: -13px; left: -14px; width: 142px; height: 160px; background: var(--tz-blue); }
+.tz-about-img { position: relative; z-index: 1; height: 700px; }
+.tz-about-item { margin-bottom: 1.6rem; }
+.tz-about-item h5 { display: flex; align-items: center; gap: 14px; font-family: var(--tz-head); font-weight: 700; color: var(--tz-navy); font-size: 1.3rem; margin-bottom: .6rem; }
+.tz-arrow-icon { width: 30px; height: 30px; border-radius: 50%; background: var(--tz-blue); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: .95rem; font-family: "Work Sans", Arial, sans-serif; font-weight: 400; }
+.tz-about-item p { color: var(--tz-gray); margin: 0; line-height: 1.9; }
+
+/* ===== Banner penawaran ===== */
+.tz-offer { min-height: 720px; display: flex; align-items: center; padding: 90px 0; }
+.tz-offer-card { background: #1b75c4; color: #fff; text-align: center; padding: 80px 56px; border-radius: 8px; }
+.tz-offer-card h2 { font-weight: 700; font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 1.6rem; }
+.tz-offer-card p { font-family: var(--tz-head); font-style: italic; font-size: 1.3rem; line-height: 1.8; margin-bottom: 2.4rem; }
+.tz-btn-light { background: var(--tz-blue); color: #fff; border-radius: 3px; padding: .95rem 2.2rem; font-weight: 500; }
+.tz-btn-light:hover { background: #fff; color: var(--tz-blue); }
+
+/* ===== Kartu kapal ===== */
+.tz-boat { border: 1px solid #e3e6ea; border-radius: 6px; overflow: hidden; background: #fff; height: 100%; transition: box-shadow .25s, transform .25s; }
+.tz-boat:hover { box-shadow: 0 10px 28px rgba(0,0,0,.12); transform: translateY(-4px); }
+.tz-boat-img { height: 225px; }
+.tz-boat-body { padding: 26px 24px; }
+.tz-boat-body h5 { font-family: var(--tz-head); font-weight: 700; color: var(--tz-navy); font-size: 1.45rem; margin-bottom: .9rem; }
+.tz-rating { color: var(--tz-gray); font-size: .9rem; }
+.tz-stars { color: #ffb400; letter-spacing: 3px; font-size: 1.05rem; margin-right: 8px; }
+.tz-boat-body hr { margin: 1.2rem 0; border-color: #dfe3e8; opacity: 1; }
+.tz-boat-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tz-from { display: block; font-family: var(--tz-head); font-size: .95rem; color: var(--tz-navy); }
+.tz-price { color: var(--tz-blue); font-size: 1.5rem; font-weight: 500; white-space: nowrap; }
+.tz-boat .tz-btn-sm { padding: .6rem 1.2rem; border-color: #333; color: #222; font-size: .9rem; border-radius: 2px; }
+.tz-boat .tz-btn-sm:hover { background: var(--tz-blue); border-color: var(--tz-blue); color: #fff; }
+
+/* ===== Layanan ===== */
+.tz-service { background: #fff; padding: 34px 26px; text-align: center; border-radius: 4px; height: 100%; transition: box-shadow .25s, transform .25s; }
+.tz-service:hover { box-shadow: 0 10px 28px rgba(0,0,0,.12); transform: translateY(-4px); }
+.tz-service h5 { font-family: var(--tz-head); font-weight: 700; color: var(--tz-navy); margin: 1rem 0 .5rem; }
+.tz-service p { color: var(--tz-gray); font-size: .9rem; margin: 0; }
+.tz-icon { width: 70px; height: 70px; border-radius: 50%; background: #e6f7fd; display: inline-flex; align-items: center; justify-content: center; transition: background .25s; }
+.tz-icon svg { width: 32px; height: 32px; fill: none; stroke: var(--tz-blue); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.tz-service:hover .tz-icon { background: var(--tz-blue); }
+.tz-service:hover .tz-icon svg { stroke: #fff; }
+
+/* ===== Mosaic destinasi ===== */
+.tz-mosaic { display: grid; grid-template-columns: repeat(4,1fr); grid-auto-rows: 210px; gap: 14px; }
+.tz-tile { position: relative; display: block; overflow: hidden; border-radius: 4px; color: #fff; text-decoration: none; transition: transform .3s; }
+.tz-tile::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,25,60,.75), rgba(5,25,60,.05) 60%); }
+.tz-tile:hover { transform: scale(1.02); color: #fff; }
+.tz-tile span { position: absolute; left: 18px; bottom: 14px; font-family: var(--tz-head); font-weight: 700; font-size: 1.15rem; }
+.tz-tile small { display: block; font-family: "Work Sans","Segoe UI",Arial,sans-serif; font-weight: 400; font-size: .75rem; opacity: .85; }
+.tz-m1 { grid-column: span 2; grid-row: span 2; }
+.tz-m4 { grid-column: span 2; }
+.tz-m6 { grid-column: span 2; }
+
+/* ===== Banner video + counter ===== */
+.tz-video-banner { position: relative; padding: 100px 0; color: #fff; background: linear-gradient(rgba(5,25,60,.7), rgba(5,25,60,.7)), url("../images/video.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); background-size: cover; background-position: center; background-attachment: fixed; }
+.tz-play { width: 84px; height: 84px; border-radius: 50%; border: 2px solid #fff; background: rgba(255,255,255,.15); color: #fff; font-size: 1.8rem; padding-left: 6px; transition: background .25s, transform .25s; }
+.tz-play:hover { background: var(--tz-blue); border-color: var(--tz-blue); transform: scale(1.08); }
+.tz-video-title { font-family: var(--tz-head); font-weight: 700; font-size: clamp(1.8rem,4vw,2.8rem); margin-top: 1.5rem; }
+.tz-count { font-family: var(--tz-head); font-weight: 700; font-size: clamp(2.2rem,5vw,3.2rem); color: var(--tz-blue); }
+.tz-video-banner p { margin: 0; letter-spacing: 1px; text-transform: uppercase; font-size: .85rem; }
+
+/* ===== Testimoni ===== */
+.tz-avatar { width: 84px; height: 84px; border-radius: 50%; margin: 0 auto 1.4rem; background: linear-gradient(135deg,var(--tz-blue),#0b3a63); color: #fff; font-family: var(--tz-head); font-weight: 700; font-size: 1.6rem; display: flex; align-items: center; justify-content: center; }
+.tz-quote { font-family: var(--tz-head); font-size: 1.2rem; font-style: italic; color: #555; margin-bottom: 1.2rem; }
+.tz-testi-dots { position: static; margin: 2rem 0 0; }
+.tz-testi-dots button { background-color: var(--tz-blue) !important; width: 10px !important; height: 10px !important; border-radius: 50%; border: 0 !important; }
+
+/* ===== Tim ===== */
+.tz-member { background: #fff; text-align: center; padding-bottom: 24px; border-radius: 4px; overflow: hidden; border: 1px solid #e3e6ea; transition: transform .25s; }
+.tz-member:hover { transform: translateY(-5px); }
+.tz-member-img { height: 260px; margin-bottom: 18px; }
+.tz-member h5 { font-family: var(--tz-head); font-weight: 700; color: var(--tz-navy); margin-bottom: .2rem; }
+.tz-member > span { color: var(--tz-blue); font-size: .85rem; }
+.tz-social-dark { margin-top: 14px; }
+.tz-social-dark a { display: inline-flex; width: 30px; height: 30px; border-radius: 50%; align-items: center; justify-content: center; background: #e6f7fd; color: var(--tz-blue); text-decoration: none; font-size: .75rem; font-weight: 700; margin: 0 3px; }
+.tz-social-dark a:hover { background: var(--tz-blue); color: #fff; }
+
+/* =====  Blog ===== */
+.tz-card { border: 1px solid #e3e6ea; border-radius: 6px; overflow: hidden; transition: transform .25s, box-shadow .25s; }
+.tz-card:hover { transform: translateY(-5px); box-shadow: 0 10px 28px rgba(0,0,0,.12); }
+.tz-card .card-title { font-family: var(--tz-head); font-weight: 700; color: var(--tz-navy); }
+.tz-blog-main-img { height: 300px; }
+.tz-blog-img { height: 130px; }
+.tz-readmore { color: var(--tz-blue); font-weight: 600; text-decoration: none; font-size: .9rem; }
+.tz-readmore:hover { color: var(--tz-blue-dark); }
+
+/* ===== Contact ===== */
+.tz-contact-title { font-family: var(--tz-head); font-weight: 700; color: #111; font-size: 2.4rem; margin-bottom: 1.6rem; }
+.tz-contact-form .form-control { background: #e8f8fd; border: 1px solid #c9ecf9; border-radius: 10px; padding: .95rem 1.4rem; color: #333; }
+.tz-contact-form .form-control::placeholder { color: #6f7d88; }
+.tz-contact-form .form-control:focus { background: #e8f8fd; border-color: var(--tz-blue); box-shadow: 0 0 0 .2rem rgba(0,168,232,.2); }
+.tz-btn-submit { background: #dff4fc; color: var(--tz-blue); border: 0; border-radius: 30px; padding: .9rem; font-weight: 500; }
+.tz-btn-submit:hover { background: var(--tz-blue); color: #fff; }
+.tz-map { width: 100%; height: 470px; border: 0; border-radius: 4px; background: #e8f8fd; }
+
+/* ===== Responsif ===== */
+@media (max-width: 991.98px) {
+  .tz-section { padding: 70px 0; }
+  .tz-mosaic { grid-template-columns: repeat(2,1fr); grid-auto-rows: 180px; }
+  .tz-m1 { grid-column: span 2; grid-row: span 1; }
+  .tz-m4, .tz-m6 { grid-column: span 1; }
+  .tz-about-img { height: 520px; }
+  .tz-offer { min-height: 560px; }
+  .tz-offer-card { padding: 50px 30px; }
+  .tz-video-banner { background-attachment: scroll; }
+  .tz-booking-card { padding: 32px 18px 36px; }
+}
+@media (max-width: 575.98px) {
+  .tz-booking { margin-top: -40px; }
+  .tz-about-img { height: 380px; }
+  .tz-script::before, .tz-script::after { flex-basis: 34px; }
+}
+
+/* ===== Kelas gambar (ganti foto cukup taruh file bernama sama di images/) ===== */
+.pic-about { background-image: url("../images/about.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-offer { background-image: url("../images/offer.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.pic-boat1 { background-image: url("../images/boat1.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-boat2 { background-image: url("../images/boat2.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.pic-boat3 { background-image: url("../images/boat3.jpg"), url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.pic-dest1 { background-image: url("../images/dest1.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-dest2 { background-image: url("../images/dest2.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.pic-dest3 { background-image: url("../images/dest3.jpg"), url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.pic-dest4 { background-image: url("../images/dest4.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-dest5 { background-image: url("../images/dest5.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.pic-dest6 { background-image: url("../images/dest6.jpg"), url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.pic-dest7 { background-image: url("../images/dest7.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-team1 { background-image: url("../images/team1.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-team2 { background-image: url("../images/team2.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.pic-team3 { background-image: url("../images/team3.jpg"), url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.pic-team4 { background-image: url("../images/team4.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-blog1 { background-image: url("../images/blog1.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-blog2 { background-image: url("../images/blog2.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.pic-blog3 { background-image: url("../images/blog3.jpg"), url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.pic-blog4 { background-image: url("../images/blog4.jpg"), url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.pic-blog5 { background-image: url("../images/blog5.jpg"), url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }

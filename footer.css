@@ -1,0 +1,120 @@
+/* ===== Section ===== */
+.tz-cta { background: #f4f5f7; padding: 80px 0; text-align: center; }
+.tz-cta h2 {
+  font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); color: #1b1b2f; line-height: 1.25;
+}
+.tz-cta p { max-width: 520px; margin: 1.2rem auto 1.8rem; color: #777; font-size: .9rem; }
+.tz-cta .btn-contact {
+  border: 1px solid #1da1f2; color: #1da1f2; background: #fff;
+  border-radius: 3px; padding: .7rem 2rem; font-weight: 500; font-size: .9rem;
+}
+.tz-cta .btn-contact:hover { background: #1da1f2; color: #fff; }
+
+/* ===== Footer (4 kolom) ===== */
+.tz-footer { background: #10264a; color: #cfd8e6; padding: 70px 0 0; font-size: .85rem; }
+.tz-footer h5 {
+  font-family: Georgia, "Times New Roman", serif; color: #fff;
+  font-size: 1.05rem; font-weight: 700; margin-bottom: 1.4rem;
+}
+.tz-footer .tz-logo-text .trip { color: #fff; }
+.tz-footer p { line-height: 1.8; margin: 1.2rem 0; }
+
+.tz-footer a { color: #cfd8e6; text-decoration: none; transition: color .2s; }
+.tz-footer a:hover { color: #1da1f2; }
+.tz-footer .tz-links li { margin-bottom: .7rem; }
+
+.tz-contact-item { display: flex; gap: .7rem; margin-bottom: 1rem; }
+.tz-contact-item svg { flex: 0 0 16px; margin-top: 3px; fill: #1da1f2; }
+.tz-contact-item strong { display: block; color: #fff; }
+
+.tz-social a {
+  width: 32px; height: 32px; border-radius: 50%; background: #2a3f66; color: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-right: 8px; font-size: .8rem; font-weight: 700;
+}
+.tz-social a:hover { background: #1da1f2; color: #fff; }
+
+.tz-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; max-width: 200px; }
+.tz-gal { aspect-ratio: 1 / 1; background-size: cover; background-position: center; background-color: #2a3f66; }
+.tz-gal-1 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.tz-gal-2 { background-image: url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.tz-gal-3 { background-image: url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.tz-gal-4 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); background-position: right center; }
+
+/* ===== Copyright ===== */
+.tz-copy { border-top: 1px solid rgba(255,255,255,.15); margin-top: 40px; padding: 22px 0; text-align: center; }
+.tz-copy span { color: #1da1f2; }
+
+/* ===== floating button ===== */
+.tz-fab {
+  position: fixed; bottom: 24px; width: 48px; height: 48px; border-radius: 50%;
+  border: 0; color: #fff; display: flex; align-items: center; justify-content: center;
+  z-index: 1030; box-shadow: 0 4px 12px rgba(0,0,0,.3); cursor: pointer;
+}
+.tz-up { left: 24px; background: #222; font-size: .9rem; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
+.tz-up.show { opacity: 1; visibility: visible; }
+.tz-up:hover { background: #1da1f2; }
+.tz-chat { right: 24px; background: #5b4bdb; }
+.tz-chat:hover { background: #4636c4; }
+
+
+/* ===== Section ===== */
+.tz-cta { background: #f4f5f7; padding: 80px 0; text-align: center; }
+.tz-cta h2 {
+  font-family: "Playfair Display", Georgia, serif; font-weight: 700;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); color: #1b1b2f; line-height: 1.25;
+}
+.tz-cta p { max-width: 520px; margin: 1.2rem auto 1.8rem; color: #777; font-size: .9rem; }
+.tz-cta .btn-contact {
+  border: 1px solid #00a8e8; color: #00a8e8; background: #fff;
+  border-radius: 3px; padding: .7rem 2rem; font-weight: 500; font-size: .9rem;
+}
+.tz-cta .btn-contact:hover { background: #00a8e8; color: #fff; }
+
+/* ===== Footer ===== */
+.tz-footer { background: #10264a; color: #cfd8e6; padding: 70px 0 0; font-size: .85rem; }
+.tz-footer h5 {
+  font-family: "Playfair Display", Georgia, serif; color: #fff;
+  font-size: 1.05rem; font-weight: 700; margin-bottom: 1.4rem;
+}
+.tz-footer .tz-logo-text .trip { color: #fff; }
+.tz-footer p { line-height: 1.8; margin: 1.2rem 0; }
+
+.tz-footer a { color: #cfd8e6; text-decoration: none; transition: color .2s; }
+.tz-footer a:hover { color: #00a8e8; }
+.tz-footer .tz-links li { margin-bottom: .7rem; }
+
+.tz-contact-item { display: flex; gap: .7rem; margin-bottom: 1rem; }
+.tz-contact-item svg { flex: 0 0 16px; margin-top: 3px; fill: #00a8e8; }
+.tz-contact-item strong { display: block; color: #fff; }
+
+.tz-social a {
+  width: 32px; height: 32px; border-radius: 50%; background: #2a3f66; color: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-right: 8px; font-size: .8rem; font-weight: 700;
+}
+.tz-social a:hover { background: #00a8e8; color: #fff; }
+
+.tz-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; max-width: 200px; }
+.tz-gal { aspect-ratio: 1 / 1; background-size: cover; background-position: center; background-color: #2a3f66; }
+.tz-gal-1 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); }
+.tz-gal-2 { background-image: url("../images/y2.jpg"), linear-gradient(135deg,#0a4a6e,#2fb5c9); }
+.tz-gal-3 { background-image: url("../images/y3.jpg"), linear-gradient(135deg,#123a73,#6a8fd8); }
+.tz-gal-4 { background-image: url("../images/y1.jpg"), linear-gradient(135deg,#0b3a63,#3a8fc7); background-position: right center; }
+
+/* ===== Copyright ===== */
+.tz-copy { border-top: 1px solid rgba(255,255,255,.15); margin-top: 40px; padding: 22px 0; text-align: center; }
+.tz-copy span { color: #00a8e8; }
+
+/* ===== floating button ===== */
+.tz-fab {
+  position: fixed; bottom: 24px; width: 48px; height: 48px; border-radius: 50%;
+  border: 0; color: #fff; display: flex; align-items: center; justify-content: center;
+  z-index: 1030; box-shadow: 0 4px 12px rgba(0,0,0,.3); cursor: pointer;
+}
+.tz-up { left: 24px; background: #222; font-size: .9rem; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
+.tz-up.show { opacity: 1; visibility: visible; }
+.tz-up:hover { background: #00a8e8; }
+.tz-chat { right: 24px; background: #5b4bdb; }
+.tz-chat:hover { background: #4636c4; }
